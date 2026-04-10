@@ -1,0 +1,133 @@
+@charset "utf-8";
+* {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    /* [disabled]top: 100px; */
+    height: auto;
+    padding-right: 0px;
+}
+#contenedor {
+	background-color: #000000;
+    width: 1200px;
+    height: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+#contenedor header {
+    background-color: #000000;
+    margin-right: auto;
+    margin-left: auto;
+    width: 1200px;
+    height: 100px;
+    float: left;
+}
+#contenedor main {
+    width: 1200px;
+    height: 670px;
+    margin-right: auto;
+    margin-left: auto;
+    background-color: #BFBDBE;
+    padding: 40px;
+    float: left;
+}
+
+
+
+#contenedor section {
+    width: 1200px;
+    height: 670px;
+	
+	
+}
+
+#contenedor section article {
+    padding-top: 40px;
+    padding-right: 40px;
+    padding-left: 40px;
+    padding-bottom: 40px;
+    width: 600px;
+    height: 670px;
+    float: left;
+}
+section article img {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-right: 20px;
+    margin-left: 20px;
+    padding-right: 20px;
+    padding-left: 20px;
+    height: auto;
+}
+
+
+#contenedor footer {
+    margin-left: auto;
+    margin-right: auto;
+    width: 1200px;
+    height: 80px;
+    background-color: #736F70;
+    float: left;
+}
+#contenedor nav {
+    width: 1200px;
+    height: 50px;
+    background-color: #736F70;
+    float: left;
+}
+#contenedor nav ul {
+    list-style-type: none;
+}
+nav ul li {
+    float: left;
+    margin-right: 41px;
+    width: 325px;
+    height: 10px;
+    margin-left: 20px;
+}
+ul li a {
+    color: #000000;
+    text-decoration: none;
+}
+#contenedor section .clase2 {
+    padding-top: 20px;
+    padding-right: 20px;
+    padding-left: 20px;
+    padding-bottom: 20px;
+    width: 370px;
+    height: 620px;
+    float: left;
+    margin: 10;
+}
+#contenedor .clase2 {
+    width: 1200px;
+    height: 670px;
+    margin-right: auto;
+    margin-left: auto;
+    background-color: #000000;
+    padding: 40px;
+    float: left;
+    text-align: left;
+}
+
+#contenedor .clase3 {
+    padding-top: 20px;
+    padding-right: 20px;
+    padding-left: 20px;
+    padding-bottom: 20px;
+    width: 1200px;
+    height: 670px;
+    float: left;
+    margin: 10;
+}
+
+#contenedor .clase3 .clase3 {
+    padding-top: 20px;
+    padding-right: 20px;
+    padding-left: 20px;
+    padding-bottom: 20px;
+    width: 370px;
+    height: 300px;
+    float: left;
+    margin: 10;
+}
